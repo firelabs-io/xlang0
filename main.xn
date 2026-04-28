@@ -1,0 +1,4 @@
+fc main(){
+	x:int = 69;
+	return x;	
+}
